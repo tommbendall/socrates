@@ -559,9 +559,6 @@ case (ip_cloud_ice_water, ip_cloud_combine_ice_water)
               frac(l, k)*frac_liq(l, k) / (frac_liq(l, k)+frac_ice(l, k))
             frac_ice(l, k) = &
               frac(l, k)*frac_ice(l, k) / (frac_liq(l, k)+frac_ice(l, k))
-          else
-            frac_liq(l, k) = 0.0_RealK
-            frac_ice(l, k) = 0.0_RealK
           end if
         end do
       end do
